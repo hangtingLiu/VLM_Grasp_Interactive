@@ -1,1 +1,25 @@
+# Python bytecode and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Python and CUDA extension build output
+build/
+dist/
+*.egg-info/
+*.so
+
+# Local environments and settings
+/.venv/
+/venv/
+.env
+.env.*
+!.env.example
+
+# Local model weights and generated output
 sam_b.pt
+*.log
+/mask1.png
+/temp_audio.wav

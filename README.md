@@ -2,8 +2,7 @@
 
 > 基于参考文章进行环境配置与项目搭建。
 
-[![Project Status](https://img.shields.io/badge/status-active-brightgreen)](https://github.com/graspnet/graspnet-baseline)  
-[![Python Version](https://img.shields.io/badge/python-3.10-blue)](https://www.python.org/downloads/release/python-3100/)
+[![Project Status](https://img.shields.io/badge/status-active-brightgreen)](https://github.com/graspnet/graspnet-baseline) [![Python Version](https://img.shields.io/badge/python-3.10-blue)](https://www.python.org/downloads/release/python-3100/)
 
 ---
 
@@ -12,6 +11,8 @@
 
 > **相关视频：**  
 > [【mujoco】多模态大模型协助UR机械臂实现抓取任务](https://www.bilibili.com/video/BV1r4pFz5EZ9/?share_source=copy_web&vd_source=66cd731dbf7f013478ae50f3c9609159)
+>
+> ![MuJoCo 中的 UR 机械臂交互抓取演示](docs/mujoco-grasp-demo.png)
 
 ---
 
